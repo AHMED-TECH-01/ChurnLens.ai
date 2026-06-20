@@ -1,0 +1,6 @@
+{
+  "name": "ChurnLens",
+  "description": "AI-powered Subscription Cancellation Intelligence Tool SaaS",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
